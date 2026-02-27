@@ -10,6 +10,8 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:advicely/data/datasource.dart' as datasource;
 
 class ConseilPage extends StatefulWidget {
+  const ConseilPage({super.key});
+
   @override
   State<ConseilPage> createState() => _ConseilPageState();
 }
