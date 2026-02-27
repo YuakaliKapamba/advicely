@@ -1,4 +1,3 @@
-import 'package:advicely/data/model.dart';
 import 'package:advicely/widgets/copie_button.dart';
 import 'package:advicely/widgets/generer_button.dart';
 import 'package:advicely/widgets/panneau_central.dart';
